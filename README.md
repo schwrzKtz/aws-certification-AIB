@@ -1,79 +1,33 @@
 # aws-certification-AIB
-AWS認定 AI Business Strategist（AIB-C01）の勉強用リポジトリ
+
+AWS Certified AI Business Strategist (AIB-C01) 認定の勉強用リポジトリです。
+練習問題を解く上で必要な知識を整理して貯めていきます。
+
+## docs/ 目次
+
+| ファイル | 内容 |
+| --- | --- |
+| [00-exam-key-points.md](docs/00-exam-key-points.md) | 試験直前重要ポイント要約 |
+| [01-ai-fundamentals.md](docs/01-ai-fundamentals.md) | AIの基礎とリテラシー（用語、ルールベース vs AI、AIエージェント、シャドーAI、プロンプト／RAG／ファインチューニング）【Domain 1: 24%】 |
+| [02-ai-strategy-business-value.md](docs/02-ai-strategy-business-value.md) | AI戦略とビジネス価値（Build/Buy/Partner、優先順位付け、KPI・ベースライン・ROI、先行指標、競争優位）【Domain 2: 28%】 |
+| [03-ai-governance-responsible-ai.md](docs/03-ai-governance-responsible-ai.md) | AIガバナンスと責任あるAI（責任あるAIの側面、Human-in-the-loop、ガバナンス体制、リスク分類、バイアス、ハルシネーション）【Domain 3: 24%】 |
+| [04-ai-transformation.md](docs/04-ai-transformation.md) | ビジネスレディネスとAIトランスフォーメーション（成熟度、データ基盤、チェンジマネジメント、CoE、パイロット→本番）【Domain 4: 24%】 |
+| [05-aws-ai-services.md](docs/05-aws-ai-services.md) | AWSのAIサービス（Bedrock、SageMaker AI、Amazon Quick、用途特化型AIサービス）と比較表 |
+| [06-aws-frameworks-and-cost.md](docs/06-aws-frameworks-and-cost.md) | AWSフレームワーク（CAF、責任共有モデル、Well-Architected Responsible AI Lens）と料金体系・コスト管理ツール |
 
 ## 試験概要
 
 | 項目 | 内容 |
 | --- | --- |
 | 試験コード | AIB-C01 |
-| カテゴリ | Business（ビジネス認定） |
 | 試験時間 | 130分 |
 | 出題形式 | 多肢選択（4択で正解1つ）、複数選択（5つ以上の選択肢から正解2つ以上） |
-| 採点 | 100〜1,000のスケールスコア、合格ライン700（補償型採点） |
-| 対象者 | AI施策を評価・推進・拡大するビジネス職（PdM、PM、営業、事業部門マネージャー、コンサルタント、マーケター、ビジネスアナリストなど） |
-| 推奨経験 | AIを導入するチームとの協業経験6か月程度（コーディングやAWSの実装経験は不要） |
+| 合格ライン | 700 / 1,000（補償型採点） |
+| 対象者 | AIを自分で構築しないが、AI施策を評価・推進・拡大するビジネス職 |
+| 公式試験ガイド | https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01.html |
 
-公式試験ガイド: https://docs.aws.amazon.com/aws-certification/latest/ai-business-strategist-01/ai-business-strategist-01.html
+## 使い方
 
-## 目次
-
-| 章 | タイトル | 試験ドメイン | 配点 |
-| --- | --- | --- | --- |
-| 0章 | はじめに | - | - |
-| 1章 | AIの基礎とリテラシー | Domain 1: AI Fundamentals and Literacy | 24% |
-| 2章 | AI戦略とビジネス価値の創出 | Domain 2: AI Strategy and Business Value Creation | 28% |
-| 3章 | AIガバナンスと責任あるAIのリーダーシップ | Domain 3: AI Governance and Responsible AI Leadership | 24% |
-| 4章 | ビジネスレディネス、リーダーシップ、AIトランスフォーメーション | Domain 4: Business Readiness, Leadership, and AI Transformation | 24% |
-| 5章 | 押さえておくべきAWSサービスとフレームワーク | 横断 | - |
-| 6章 | 練習問題 | 全ドメイン | - |
-
-## スケジュール
-
-1週目　0章・1章（AIの基礎）  
-2〜3週目　2章（AI戦略とビジネス価値）※配点最大  
-4週目　3章（ガバナンスと責任あるAI）  
-5週目　4章（組織変革とスケール）  
-6週目　5章（AWSサービス）・6章（練習問題）、公式練習問題  
-7週目　弱点復習 → 受験  
-
-## 構成
-
-* 1節あたり「ポイント → 解説 → 試験対策のツボ」の順で記載
-* 節見出し（`#`）
-* 大見出し（`##`）
-* 小見出し（`###`）
-* 図は手書きでもO.K.
-
-## ペルソナ
-
-　AIを使う側・推進する側のビジネスパーソン。AI/MLの数式やコードは書かないが、技術チームと会話し、投資判断・ガバナンス・組織変革をリードする立場の人。
-
-## 原稿管理について
-　GitHubで管理します。学習トピックごとにブランチを作成し、まとまった単位でmainにマージしてください。ファイルの管理体系は、以下のとおりです。  
-
-```
-.
-├── contents
-|   └── chapter01
-|       ├── 01-00-00-AIFundamentalsAndLiteracy.md
-|       ├── 01-01-00-CoreAIConceptsAndTerminology.md
-|       ├── images
-|       ├── sources
-|       └── origine_files
-|   └── chapter02
-|       ├── images
-|       ├── sources
-|       └── origine_files
-```
-
-* contentsディレクトリ以下に原稿を格納
-* 章ごとにディレクトリを作成
-* 目次の節ごとにMarkDown形式でファイル作成。
-* MarkDownのファイル名は、章番号-節番号-項番号-タイトル英字.md (ex 01-01-00-CoreAIConceptsAndTerminology.md)
-* 挿入する図がある場合は、imagesディレクトリに格納
-* サンプル（ROI計算シートなど）がある場合は、sourcesに格納
-* 図の作成元のパワポ・Keynote等がある場合は、origine_filesに格納
-
-## 学習メモ・質問について
-
-　GitHubのIssueを利用します。わからない用語や、試験ガイドとの差分に気づいたらトピックごとに気軽に課題として上げてください。解決した場合は、クローズしてください。
+- 新しい知識・用語が出てきたら、該当するトピックの `docs/*.md` に追記する。
+- ★マークは特に試験で頻出・重要なポイント。実際の試験や練習問題で出題を確認したら★を付け、`00-exam-key-points.md` にも要約を追記する。
+- 情報が増えてきたらファイルを分割・再構成する。
